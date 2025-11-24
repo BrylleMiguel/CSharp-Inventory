@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 
 namespace Inventory
 {
@@ -7,7 +6,7 @@ namespace Inventory
     {
         static void Main()
         {
-            Console.Write("hello");
+            Console.Write("hello world!");
         }
     }
 }
